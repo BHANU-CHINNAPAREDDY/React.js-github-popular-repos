@@ -1,0 +1,19 @@
+.language-container {
+  margin: 5px;
+}
+.language-btn {
+  outline: none;
+  border: none;
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+  background-color: transparent;
+  padding: 2px 12px;
+  cursor: pointer;
+}
+.active-btn {
+  border: 1px solid #0284c7;
+  color: #0284c7;
+  border-radius: 10px;
+}

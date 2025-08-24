@@ -1,0 +1,38 @@
+.repos-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  font-family: 'Lobster';
+  font-size: 40px;
+}
+
+.tabs-list {
+  list-style-type: none;
+  padding: 0px;
+  display: flex;
+}
+.repos-list-container {
+  width: 600px;
+  align-self: center;
+  list-style-type: none;
+  padding: 0px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.failure-view-container {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.failure-img {
+  width: 350px;
+}
+.failure-description {
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: bold;
+}
